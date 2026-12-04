@@ -1,7 +1,7 @@
 import os
 import json
 from pathlib import Path
-
+from functools import lru_cache
 from dotenv import load_dotenv
 from groq import Groq
 from langfuse import observe, get_client
@@ -14,12 +14,15 @@ except ModuleNotFoundError:
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
-api_key = os.getenv("GROQ_API_KEY")
+@lru_cache(maxsize=1)
+def get_groq_client():
+    """Initialize the Groq client only when an API call is needed."""
+    api_key = os.getenv("GROQ_API_KEY")
 
-if not api_key:
-    raise ValueError("GROQ_API_KEY is missing from .env")
+    if not api_key:
+        raise ValueError("GROQ_API_KEY is missing from .env")
 
-client = Groq(api_key=api_key)
+    return Groq(api_key=api_key)
 
 MODEL = "openai/gpt-oss-20b"
 
@@ -101,10 +104,10 @@ def ask_helpdesk(question: str) -> dict:
     ]
 
     metrics = measure_llm_call(
-        client=client,
-        model=MODEL,
-        messages=messages
-    )
+    client=get_groq_client(),
+    model=MODEL,
+    messages=messages
+)
 
     return {
         "answer": metrics["answer"],
