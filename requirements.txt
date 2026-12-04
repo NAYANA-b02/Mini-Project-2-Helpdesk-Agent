@@ -1,0 +1,7 @@
+groq
+python-dotenv
+langfuse
+mcp<2
+opentelemetry-api
+opentelemetry-sdk
+pytest

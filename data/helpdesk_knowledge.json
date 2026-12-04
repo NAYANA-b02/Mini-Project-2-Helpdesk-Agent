@@ -1,0 +1,32 @@
+[
+  {
+    "id": "KB001",
+    "topic": "Ticket Submission",
+    "content": "Employees can submit a support ticket by providing a clear title, a description of the problem, a category, and a priority."
+  },
+  {
+    "id": "KB002",
+    "topic": "Ticket Priority",
+    "content": "High priority tickets should be addressed before Medium and Low priority tickets. Priority indicates urgency, not workflow progress."
+  },
+  {
+    "id": "KB003",
+    "topic": "Ticket Status",
+    "content": "Open means the ticket has been submitted. In Progress means support is working on it. Resolved means a solution has been provided. Closed means the ticket process is complete."
+  },
+  {
+    "id": "KB004",
+    "topic": "Ticket Assignment",
+    "content": "Support team members review submitted tickets and handle them according to their category and priority."
+  },
+  {
+    "id": "KB005",
+    "topic": "Ticket Tracking",
+    "content": "Employees can track a ticket using its ticket ID and check its current status."
+  },
+  {
+    "id": "KB006",
+    "topic": "Ticket Categories",
+    "content": "Available ticket categories are Hardware, Software, Network, Access, and Other."
+  }
+]

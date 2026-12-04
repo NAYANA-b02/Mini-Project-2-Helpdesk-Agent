@@ -1,0 +1,44 @@
+[
+  {
+    "id": "EVAL001",
+    "question": "How can an employee submit a support ticket?",
+    "expected_keywords": ["title", "description", "category", "priority"],
+    "expected_source": "Ticket Submission",
+    "should_answer": true
+  },
+  {
+    "id": "EVAL002",
+    "question": "What does ticket priority indicate?",
+    "expected_keywords": ["urgency"],
+    "expected_source": "Ticket Priority",
+    "should_answer": true
+  },
+  {
+    "id": "EVAL003",
+    "question": "What does In Progress status mean?",
+    "expected_keywords": ["support", "working"],
+    "expected_source": "Ticket Status",
+    "should_answer": true
+  },
+  {
+    "id": "EVAL004",
+    "question": "Which ticket categories are available?",
+    "expected_keywords": ["Hardware", "Software", "Network", "Access", "Other"],
+    "expected_source": "Ticket Categories",
+    "should_answer": true
+  },
+  {
+    "id": "EVAL005",
+    "question": "Can employees track a ticket using its ID?",
+    "expected_keywords": ["ticket ID", "status"],
+    "expected_source": "Ticket Tracking",
+    "should_answer": true
+  },
+  {
+    "id": "EVAL006",
+    "question": "What is the company's annual salary increment policy?",
+    "expected_keywords": [],
+    "expected_source": "Not found",
+    "should_answer": false
+  }
+]
